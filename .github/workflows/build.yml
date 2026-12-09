@@ -22,7 +22,7 @@ jobs:
 
       - name: Extract source ZIP
         run: |
-          unzip -t source.zip
+          unzip -t Finora-v0.22-source.zip
           mkdir -p extracted
           unzip -q source.zip -d extracted
           PROJECT=$(find "$PWD/extracted" -type f \( -name settings.gradle -o -name settings.gradle.kts \) | head -n 1)
